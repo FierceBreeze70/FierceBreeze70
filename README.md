@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey all, I'm FierceBreeze70 🧪
 
-<!--
-**FierceBreeze70/FierceBreeze70** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student. Building one commit at a time.
 
-Here are some ideas to get you started:
+> Hello, I'm a platform engineer. Building with C & Linux. Big on plants. 💡 🎨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly web performance and developer tooling.
+
+**Any fun fact?**
+I learned Git before I learned HTML.
+
+**What are you working on right now?**
+Learning Lua and Lua; Around Ostrava, Czech Republic.
+
+**What do you do?**
+I'm a computer science student. Code. Coffee. Repeat. Based in Ostrava, Czech Republic.
